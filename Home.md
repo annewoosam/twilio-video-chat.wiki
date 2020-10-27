@@ -1,0 +1,73 @@
+Welcome to the twilio-video-chat wiki!
+
+Open the Twilio Console, go to ... then to Programmable Chat then to Tools and v and click on + to add a new V key and make sure you copy the SID and secret codes
+
+```sh
+
+vagrant $ mkdir twilio-video-chat
+
+vagrant $ virtualenv env
+
+vagrant $ source env/bin/activate
+
+(env) $ touch .env
+
+(env) $ echo "export TWILIO_ACCOUNT_SID='YourSIDHereFromTwilioConsole'" > .env
+
+(env) $ echo "export TWILIO_API_KEY_SID='YourAPIKeyHerefromTwilioConsole'" >> .env
+
+(env) $ echo "export TWILIO_API_KEY_SECRET='YourSecretChatAPIHereFromTwilioConsole'">> .env
+
+(env) $ touch .gitignore
+
+(env) $ echo .env > .gitignore
+
+(env) $ pip install twilio flask python-dotenv
+
+(env) $ touch app.py
+
+(env) $ mkdir static
+
+(env) $ cd static
+
+(env) $ touch styles.css
+
+(env) $ touch app.js
+
+(env) $ cd ../
+
+(env) $ nano app.py
+
+# Edit to needs, ctrl-x to exit and enter Y at prompt.
+
+(env) $ cd static
+
+(env) $ nano styles.css
+
+(env) $ nano app.js
+
+(env) $ git init
+
+(env) $ git add app.py static templates
+
+(env) $ git commit -a -m "initial commit"
+
+(env) $ git remote add origin YourGitHubRepositoryURLHere
+
+(env) $ git push origin master
+
+enter your username and password
+
+(env) $ cd ../
+
+(env) $ python app.py
+```
+
+In second terminal, provided you signed up for and installed ngrok using homebrew:
+
+```sh
+
+Terminal $ ngrok http 5000
+```
+
+Use public URL with https:// to connect from other devices.
