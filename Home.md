@@ -1,6 +1,9 @@
 Welcome to the twilio-video-chat wiki!
 
-Open the Twilio Console, go to ... then to Programmable Chat then to Tools and v and click on + to add a new V key and make sure you copy the SID and secret codes
+This is the shorthand version of https://www.twilio.com/blog/build-video-chat-application-python-javascript-twilio-programmable-video
+by Miguel Grinberg. You should install ngrok using homebrew prior to starting.
+
+Open the Twilio Console, go to ... then to Programmable Chat then to Tools and API and click on + to add a new API key and make sure you copy the SID and secret codes.
 
 ```sh
 
