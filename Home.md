@@ -83,4 +83,6 @@ Sources of "free" cameras - old cell phones or kindles that are connected to you
 
 Practical uses - limited time monitoring of a space, connecting with family over public wifi hotspots without them signing up for or signing into other services.
 
+Twilio provides a $15 start-up credit. Check your billing for different tests to estimate use cost.
+
 
