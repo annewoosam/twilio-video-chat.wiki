@@ -79,6 +79,6 @@ Note that if you are using ngrok's free service, the session will expire after a
 
 Sources of "free" cameras - old cell phones or kindles that are connected to your wifi.
 
-Practical uses - limited time monitoring of a space, connecting with family over public wifi hotspots without them signing up for other services.
+Practical uses - limited time monitoring of a space, connecting with family over public wifi hotspots without them signing up for or signing into other services.
 
 
